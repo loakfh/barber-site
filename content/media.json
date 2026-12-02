@@ -78,6 +78,16 @@
         960
       ]
     },
+    "t-work": {
+      "src": "t-work.jpg",
+      "width": 1206,
+      "height": 1185,
+      "widths": [
+        480,
+        800,
+        1200
+      ]
+    },
     "w-bun": {
       "src": "w-bun.jpg",
       "width": 720,
@@ -85,6 +95,16 @@
       "widths": [
         480,
         720
+      ]
+    },
+    "w-curls": {
+      "src": "w-curls.jpg",
+      "width": 896,
+      "height": 1280,
+      "widths": [
+        480,
+        800,
+        896
       ]
     },
     "w-mirror": {
@@ -162,6 +182,30 @@
       "width": 720,
       "height": 1280,
       "duration": 12.4
+    },
+    "clip-5": {
+      "src": "clip-5.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration": 26.7
+    },
+    "clip-6": {
+      "src": "clip-6.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration": 34.3
+    },
+    "clip-7": {
+      "src": "clip-7.mp4",
+      "width": 720,
+      "height": 1280,
+      "duration": 28.8
+    },
+    "clip-8": {
+      "src": "clip-8.mp4",
+      "width": 592,
+      "height": 1280,
+      "duration": 28.3
     },
     "cut-1": {
       "src": "cut-1.mp4",

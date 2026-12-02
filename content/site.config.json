@@ -7,8 +7,8 @@
       "tr": "Tamer Örcü, Moskova'da saç stilisti: erkek saç kesimi, sakal, kadın saç şekillendirme"
     },
     "description": {
-      "ru": "Стилист Тамер Орджю (Tamer Örcü) в Москве: мужские стрижки, борода, бритьё опасной бритвой, женские стрижки, укладки и причёски. Больше 30 лет в профессии. Принимает на проспекте Мира, улице Миклухо-Маклая и Нижней Радищевской. Запись в Telegram, WhatsApp и по телефону.",
-      "tr": "Saç stilisti Tamer Örcü Moskova'da: erkek saç kesimi, sakal, geleneksel Türk tıraşı, kadın saç şekillendirme. 30 yılı aşkın meslek deneyimi. Prospekt Mira, Mikluho-Maklaya ve Nijnyaya Radişçevskaya adreslerinde. Randevu: Telegram, WhatsApp, telefon."
+      "ru": "Стилист Тамер Орджю (Tamer Örcü) в Москве: мужские стрижки, борода, бритьё опасной бритвой, женские стрижки, укладки и причёски. Больше 30 лет в профессии. Принимает на проспекте Мира и улице Миклухо-Маклая. Запись в Telegram, WhatsApp и по телефону.",
+      "tr": "Saç stilisti Tamer Örcü Moskova'da: erkek saç kesimi, sakal, geleneksel Türk tıraşı, kadın saç şekillendirme. 30 yılı aşkın meslek deneyimi. Prospekt Mira ve Mikluho-Maklaya adreslerinde. Randevu: Telegram, WhatsApp, telefon."
     },
     "showDraftMarks": false
   },
@@ -84,7 +84,7 @@
       { "place": { "ru": "Казань", "tr": "Kazan" }, "text": { "ru": "Салон DeVille. Здесь прошла большая часть моих 19 лет в России", "tr": "DeVille salonu. Rusya'daki 19 yılımın büyük bölümü burada geçti" } },
       { "place": { "ru": "Анталья", "tr": "Antalya" }, "text": { "ru": "MIRAY Beauty: собственный салон, основатель и главный мастер", "tr": "MIRAY Beauty: kendi salonum, kurucu ve baş usta" } },
       { "place": { "ru": "Казань", "tr": "Kazan" }, "text": { "ru": "Huseyin Kanat Beauty Salon в отеле Kazan Palace by TASIGO 5★", "tr": "Huseyin Kanat Beauty Salon, Kazan Palace by TASIGO 5★ oteli" } },
-      { "place": { "ru": "Москва", "tr": "Moskova" }, "text": { "ru": "Сейчас принимаю по трём адресам", "tr": "Şimdi üç adreste çalışıyorum" } }
+      { "place": { "ru": "Москва", "tr": "Moskova" }, "text": { "ru": "Сейчас принимаю по двум адресам", "tr": "Şimdi iki adreste çalışıyorum" } }
     ]
   },
   "fire": {
@@ -101,19 +101,25 @@
     { "id": "m-pair", "wide": true, "alt": { "ru": "Мужская стрижка с боковым пробором и бородой: вид сбоку и сзади", "tr": "Yandan ayrık erkek saç kesimi ve sakal: yandan ve arkadan" } },
     { "video": "clip-4", "alt": { "ru": "Короткая женская стрижка: укладка кудрей, видео", "tr": "Kısa kadın saç kesimi: bukle şekillendirme, video" } },
     { "id": "w-bun", "alt": { "ru": "Низкий пучок на светлых волосах, вид сзади", "tr": "Sarı saçta alçak topuz, arkadan" } },
+    { "video": "clip-6", "alt": { "ru": "Мужская стрижка машинкой и ножницами, от начала до укладки, видео", "tr": "Makine ve makasla erkek saç kesimi, baştan şekillendirmeye kadar, video" } },
     { "video": "cut-1", "alt": { "ru": "Короткая мужская стрижка с переходом и бородой, видео", "tr": "Geçişli kısa erkek saç kesimi ve sakal, video" } },
     { "id": "m-boy", "alt": { "ru": "Стрижка с плавным переходом на висках, вид сбоку", "tr": "Şakaklarda yumuşak geçişli saç kesimi, yandan" } },
     { "id": "p17", "alt": { "ru": "Тамер и Дмитрий Маликов стоят рядом в зале салона", "tr": "Tamer ve Dmitri Malikov salonda yan yana" }, "caption": { "ru": "С Дмитрием Маликовым", "tr": "Dmitri Malikov ile" } },
+    { "id": "w-curls", "alt": { "ru": "Тамер укладывает локоны на длинных тёмных волосах, клиентка улыбается", "tr": "Tamer uzun koyu saçta bukleleri şekillendiriyor, müşteri gülümsüyor" } },
     { "id": "w-waves", "alt": { "ru": "Крупные локоны на длинных тёмных волосах, вид сзади", "tr": "Uzun koyu saçta iri dalgalar, arkadan" } },
     { "id": "p04", "alt": { "ru": "Короткая женская стрижка с объёмом, вид сбоку", "tr": "Hacimli kısa kadın saç kesimi, yandan" } },
+    { "video": "clip-5", "alt": { "ru": "Женская стрижка с удлинённой чёлкой и укладка на брашинг, видео", "tr": "Uzun kâküllü kadın saç kesimi ve fönle şekillendirme, video" } },
     { "video": "clip-2", "alt": { "ru": "Мужская стрижка с высоким переходом, вид со всех сторон, видео", "tr": "Yüksek geçişli erkek saç kesimi, her açıdan, video" } },
     { "id": "w-mirror", "alt": { "ru": "Тамер заканчивает укладку, клиентка улыбается в круглом зеркале", "tr": "Tamer şekillendirmeyi bitiriyor, müşteri yuvarlak aynada gülümsüyor" } },
     { "id": "m-curly", "alt": { "ru": "Стрижка на кудрявых волосах, вид сбоку", "tr": "Kıvırcık saçta kesim, yandan" } },
+    { "id": "t-work", "alt": { "ru": "Тамер за работой: внимательно смотрит на стрижку клиента", "tr": "Tamer iş başında: müşterinin saç kesimine dikkatle bakıyor" } },
     { "id": "w-pair", "alt": { "ru": "Локоны на длинных волосах: вид сбоку и сзади", "tr": "Uzun saçta bukleler: yandan ve arkadan" } },
     { "id": "m-back", "alt": { "ru": "Мужская стрижка с переходом на затылке, вид сзади", "tr": "Ensede geçişli erkek saç kesimi, arkadan" } },
+    { "video": "clip-7", "alt": { "ru": "Локоны на длинных тёмных волосах: Тамер накручивает пряди, видео", "tr": "Uzun koyu saçta bukleler: Tamer tutamları sarıyor, video" } },
     { "video": "clip-3", "alt": { "ru": "Короткая женская стрижка с текстурой, до и после, видео", "tr": "Dokulu kısa kadın saç kesimi, önce ve sonra, video" } },
     { "id": "p05", "alt": { "ru": "Собранная причёска «ракушка», вид сзади и сбоку", "tr": "Toplu saç modeli, arkadan ve yandan" } },
     { "id": "w-straight", "alt": { "ru": "Ровный срез на прямых волосах до лопаток, вид сзади", "tr": "Düz saçta küt kesim, arkadan" } },
+    { "video": "clip-8", "alt": { "ru": "Стрижка мальчику с объёмом сверху, вид со всех сторон, видео", "tr": "Erkek çocuk saç kesimi, üstte hacim, her açıdan, video" } },
     { "id": "w-selfie", "alt": { "ru": "Укладка с объёмом на длинных тёмных волосах", "tr": "Uzun koyu saçta hacimli şekillendirme" } }
   ],
   "locations": [
@@ -134,15 +140,6 @@
       "metro": { "ru": "Беляево", "tr": "Belyayevo" },
       "lines": ["#ef7e24"],
       "query": "Москва, улица Миклухо-Маклая, 37"
-    },
-    {
-      "id": "radish",
-      "name": "",
-      "address": { "ru": "Нижняя Радищевская улица, 5, стр. 1", "tr": "Nijnyaya Radişçevskaya Caddesi 5, bina 1" },
-      "floor": { "ru": "2 этаж", "tr": "2. kat" },
-      "metro": { "ru": "Таганская", "tr": "Taganskaya" },
-      "lines": ["#8d5b2d", "#943f90"],
-      "query": "Москва, Нижняя Радищевская улица, 5с1"
     }
   ],
   "reviews": [],

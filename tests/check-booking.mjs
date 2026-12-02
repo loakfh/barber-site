@@ -87,10 +87,10 @@ await p.locator('[data-route]').click();
 ok((await p.locator('#routes a').count()) === 6, 'выбор маршрута: три локации, по две ссылки');
 await p.screenshot({ path: 'work/site/m-routes.png' });
 
-// 7a. боевая сборка: три адреса без графика, достаточно выбрать место
+// 7a. боевая сборка: два адреса без графика, достаточно выбрать место
 const q = await ctx.newPage();
 await q.goto('http://localhost:4175/prod/');
-ok((await q.locator('.loc').count()) === 3, 'на боевой странице три адреса');
+ok((await q.locator('.loc').count()) === 2, 'на боевой странице два адреса');
 ok((await q.locator('.tile').count()) >= 17 && (await q.locator('.chip').count()) === 0, 'работы одной смешанной сеткой, без переключателя');
 ok((await q.locator('a[href*="instagram"]').count()) === 0, 'ссылок на Instagram нет');
 await q.locator('.loc [data-book]').first().click();
@@ -98,7 +98,7 @@ const prodText = decodeURIComponent((await q.locator('a.send[data-m="telegram"]'
 console.log('     сообщение:', prodText);
 ok(prodText === 'Здравствуйте, Тамер! Хочу записаться: «Друзья и встречи», м. Сухаревская.', 'место и метро из карточки попадают в сообщение, время не требуется', prodText);
 ok((await q.locator('a.send').count()) === 3 && (await q.locator('.ct-max a').count()) === 1, 'MAX есть в панели записи и в контактах');
-ok((await q.locator('.loc-metro i').count()) === 4, 'у адресов метро с цветом ветки');
+ok((await q.locator('.loc-metro i').count()) === 2, 'у адресов метро с цветом ветки');
 await q.goto('http://localhost:4175/prod/tr/');
 ok((await q.locator('html').getAttribute('lang')) === 'tr' && (await q.locator('.lang a[aria-current]').textContent()) === 'TR', 'турецкая версия открывается, переключатель показывает TR');
 await q.locator('.hero [data-book]').click();
